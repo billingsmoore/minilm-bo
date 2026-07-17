@@ -18,6 +18,10 @@ clustering.
 
 The trained model is published on the Hugging Face Hub as
 [billingsmoore/minilm-bo](https://huggingface.co/billingsmoore/minilm-bo), evaluated with a final
-Mean Squared Error of 0.174 against the teacher embeddings. It has since served as the base model for
-further sentence-similarity finetuning (e.g. `minilm-bo-en-sim`, used as an automated translation
-quality metric) in downstream work.
+Mean Squared Error of 0.174 against the teacher embeddings.
+
+**Status:** superseded. This model was further finetuned into a sentence-similarity model,
+[khyentsevision/minilm-bo-en-sim](https://huggingface.co/khyentsevision/minilm-bo-en-sim), which is
+used as an automated translation quality metric in downstream work. Prefer that model over training
+directly from this repo for new work; this repo is kept for the original training/clustering
+notebooks and history.

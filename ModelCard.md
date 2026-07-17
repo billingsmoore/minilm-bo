@@ -1,5 +1,10 @@
 # MiniLM-bo
 
+> **Superseded:** This model has been superseded by
+> [khyentsevision/minilm-bo-en-sim](https://huggingface.co/khyentsevision/minilm-bo-en-sim), a
+> further-finetuned sentence-similarity version of this model, used as an automated translation
+> quality metric in downstream work. Prefer that model for new work.
+
 ## Introduction
 
 Texts are embedded using a Sentence Piece transformer model. However, these models are not typically trained to effectively handle Tibetan text. Thus, a custom model must be finetuned.
